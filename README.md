@@ -6,30 +6,32 @@ Cybersecurity student focused on hands-on labs and real-world attack/defense sce
 
 ## 🔐 Skills
 
-- Linux
-- Networking
-- SSH Hardening
-- Log Analysis
-- Python (base)
+- Linux & System Administration  
+- Networking Fundamentals  
+- SSH Hardening & Security  
+- Log Analysis & Monitoring  
+- Python (basic scripting)  
 
 ---
 
-## 🧪 Labs
+## 🧪 Projects
 
-- Cyber Lab 01 – Network Reconnaissance & SSH Attack
-- (in progress) Cyber Lab 02 – SIEM Monitoring (Wazuh)
+- 🔹 Cyber Lab 01 – Network Reconnaissance & SSH Attack  
+  → Nmap scanning, SSH brute force (Hydra), log analysis, Fail2Ban defense  
 
----
-
-## 🎯 Goal
-
-Become a Cybersecurity Specialist / Red Team Operator
+- 🔹 Cyber Lab 02 – SIEM Monitoring (Wazuh) *(in progress)*  
 
 ---
 
 ## ⚙️ Tools
 
-- Nmap
-- Hydra
-- Fail2Ban
-- Linux CLI
+- Nmap  
+- Hydra  
+- Fail2Ban  
+- Linux CLI  
+
+---
+
+## 🎯 Goal
+
+Build a strong cybersecurity portfolio and become a Red Team / Security Specialist.
