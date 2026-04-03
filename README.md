@@ -1,6 +1,7 @@
 # 👋 Hi, I'm Alessio
 
 Cybersecurity student focused on hands-on labs and real-world attack/defense scenarios.
+Hands-on Cybersecurity Labs | Networking | Linux | Threat Analysis
 
 ---
 
